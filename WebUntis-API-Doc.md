@@ -38,7 +38,7 @@ Response:
             "endDateTime": "2023-07-11T15:00:00",
             "exam": null,
             "homeworks": [],
-            "id": 1330731,
+            "id": 0, // ID of the calendar event
             "integrationsSection": [],
             "klasses": [
                 {
