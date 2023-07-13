@@ -22,7 +22,7 @@ Returns JWT object containing the following structure:
 }
 ```
 
-## GET https://mese.webuntis.com/WebUntis/api/rest/view/v1/calendar-entry/detail?elementId=<elementID>&elementType=<elementType>&endDateTime=2023-07-11T15%3A00%3A00&homeworkOption=DUE&startDateTime=2023-07-11T13%3A30%3A00
+## GET https://mese.webuntis.com/WebUntis/api/rest/view/v1/calendar-entry/detail?elementId={elementID}&elementType={elementType}&endDateTime=2023-07-11T15%3A00%3A00&homeworkOption=DUE&startDateTime=2023-07-11T13%3A30%3A00
 Parameters:
 - elementType int (usually 5 for classes)
 - elementId int
