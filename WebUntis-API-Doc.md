@@ -120,3 +120,44 @@ Response:
     ]
 }
 ```
+
+## GET https://mese.webuntis.com/WebUntis/api/homeworks/lessons?startDate=20230701&endDate=20230731
+Parameters:
+- startDate string
+- endDate string
+Note:
+All Dates are in a special time format to webuntis.
+The first 4 digits are the year, the next two are the month (00 (January) to 11 (December)) and the last 2 digits are the day of the month (01 to 31).
+
+Response:
+```
+{
+    "data": {
+        "records": [
+            // Homework records for different assignments
+            { "homeworkId": XXXX, "teacherId": XX, "elementIds": [XXXX] }
+        ],
+        "homeworks": [
+            // Homework details
+            {
+                "id": XXXX, // Homework ID
+                "lessonId": XXXXX, // Lesson ID related to this homework
+                "date": XXXXXXXX, // Date when the homework was assigned (YYYYMMDD)
+                "dueDate": XXXXXXXX, // Due date for the homework (YYYYMMDD)
+                "text": "", // Homework description
+                "remark": "", // Any additional remark for the homework
+                "completed": false, // Flag indicating if the homework is completed (false for incomplete, true for completed)
+                "attachments": [] // Array of attachments associated with the homework
+            }
+        ],
+        "teachers": [
+            // Teacher details
+            { "id": XXX, "name": "XXX" }
+        ],
+        "lessons": [
+            // Lesson details
+            { "id": XXXXX, "subject": "XXX", "lessonType": "Unterricht" }
+        ]
+    }
+}
+```
