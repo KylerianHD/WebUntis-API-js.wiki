@@ -161,3 +161,53 @@ Response:
     }
 }
 ```
+
+## GET  https://mese.webuntis.com/WebUntis/api/classreg/absences/students?startDate=20220822&endDate=20230712&studentId=8411&excuseStatusId=-1
+Parameters:
+- startDate string
+- endDate string
+- studentId
+- excuseStatusId
+
+Response:
+```
+{
+  "data": {
+    "absences": [
+      // Absence records
+      {
+        "id": XXXXXX, // Absence ID
+        "startDate": XXXXXXXX, // Start date of the absence
+        "endDate": XXXXXXXX, // End date of the absence
+        "startTime": XXXX, // Start time of the absence
+        "endTime": XXXX, // End time of the absence
+        "createDate": XXXXXXXXXXXXX, // Timestamp when the absence record was created
+        "lastUpdate": XXXXXXXXXXXXX, // Timestamp when the absence record was last updated
+        "createdUser": "", // User who created the absence record
+        "updatedUser": "", // User who last updated the absence record
+        "reasonId": X, // ID of the absence reason
+        "reason": "", // Description of the absence reason
+        "text": "", // Additional information about the absence
+        "interruptions": [], // Array of interruptions during the absence
+        "canEdit": false, // Flag indicating if the absence record can be edited
+        "studentName": "", // Name of the student associated with the absence
+        "excuseStatus": "", // Status of the excuse
+        "isExcused": true, // Flag indicating if the absence is excused
+        "excuse": {
+          "id": XXXXXX, // ID of the excuse
+          "text": "", // Additional information about the excuse
+          "excuseDate": XXXXXXXX, // Date when the excuse was provided
+          "excuseStatus": "", // Status of the excuse
+          "isExcused": true, // Flag indicating if the excuse is valid
+          "userId": XXXX, // ID of the user associated with the excuse
+          "username": "" // Username of the user associated with the excuse
+        }
+      }
+    ],
+    "absenceReasons": [], // Array of possible absence reasons
+    "excuseStatuses": null, // List of possible excuse statuses
+    "showAbsenceReasonChange": false, // Flag indicating if absence reasons can be changed
+    "showCreateAbsence": false // Flag indicating if creating a new absence is allowed
+  }
+}
+```
