@@ -211,3 +211,22 @@ Response:
   }
 }
 ```
+
+## GET https://mese.webuntis.com/WebUntis/api/exams?startDate=20230701&endDate=20230731&studentId=8411&withGrades=true&klasseId=-1
+Parameters:
+- startDate
+- endDate
+- studentId
+- withGrades
+- klasseId/classId
+
+Response:
+```
+{
+    "data": {
+        "exams": [
+            // List of exams
+        ] 
+    }
+}
+```
