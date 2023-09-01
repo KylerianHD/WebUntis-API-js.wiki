@@ -1,4 +1,5 @@
 ## GET  https://mese.webuntis.com/WebUntis/api/token/new
+Only works if you send valid session cookie.
 Returns JWT object containing the following structure:
 ```
 {
